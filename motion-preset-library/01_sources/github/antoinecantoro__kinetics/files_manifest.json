@@ -1,0 +1,38 @@
+{
+  "source_id": "source_0049",
+  "source_url": "https://github.com/antoineCantoro/kinetics",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 71
+    },
+    {
+      "repo_path": "src/11/index.html",
+      "local_path": "files/src/11/index.html",
+      "bytes": 1610
+    },
+    {
+      "repo_path": "src/8/index.html",
+      "local_path": "files/src/8/index.html",
+      "bytes": 521
+    },
+    {
+      "repo_path": "src/9/index.html",
+      "local_path": "files/src/9/index.html",
+      "bytes": 521
+    },
+    {
+      "repo_path": "src/ALL/index.html",
+      "local_path": "files/src/ALL/index.html",
+      "bytes": 1165
+    },
+    {
+      "repo_path": "src/10/script.js",
+      "local_path": "files/src/10/script.js",
+      "bytes": 68
+    }
+  ]
+}

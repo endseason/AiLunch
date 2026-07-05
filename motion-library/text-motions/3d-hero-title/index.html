@@ -1,0 +1,252 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3D Hero Title</title>
+    <style>
+      :root {
+        --theme: #7357ff;
+        --bg-image: none;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #0c1018;
+        font-family: Inter, "Noto Sans JP", sans-serif;
+      }
+
+      #stage {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        color: #ffffff;
+        background:
+          radial-gradient(circle at 26% 24%, color-mix(in srgb, var(--theme) 34%, transparent), transparent 30%),
+          radial-gradient(circle at 78% 18%, rgba(86, 206, 255, 0.24), transparent 26%),
+          linear-gradient(135deg, #101724 0%, #090d14 100%);
+        perspective: 1100px;
+      }
+
+      .screen-bg {
+        position: absolute;
+        inset: 78px 96px;
+        border-radius: 34px;
+        overflow: hidden;
+        background:
+          linear-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+          linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.035));
+        background-size: 76px 76px, 76px 76px, auto;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow: 0 42px 140px rgba(0, 0, 0, 0.34);
+        transform: rotateX(6deg) rotateY(-8deg) translateZ(-120px) scale(0.94);
+        animation: screen-float 2.4s cubic-bezier(0.16, 0.9, 0.2, 1) both;
+      }
+
+      .screen-bg::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: var(--bg-image);
+        background-size: cover;
+        background-position: center;
+        opacity: 0.32;
+        filter: saturate(0.8) contrast(0.92) brightness(0.82);
+      }
+
+      .screen-bg::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(8, 11, 17, 0.12), rgba(8, 11, 17, 0.66));
+      }
+
+      .glow-line {
+        position: absolute;
+        left: 260px;
+        right: 260px;
+        top: 50%;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+        opacity: 0;
+        transform: translateY(-50%) scaleX(0.2);
+        animation: glow-line 2.4s ease-in-out both;
+      }
+
+      .title-wrap {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        padding: 120px;
+        transform-style: preserve-3d;
+      }
+
+      .headline {
+        max-width: 1320px;
+        margin: 0;
+        font-size: 118px;
+        line-height: 1.02;
+        letter-spacing: 0;
+        font-weight: 860;
+        text-shadow: 0 28px 84px rgba(0, 0, 0, 0.46);
+        transform: rotateX(22deg) translateZ(-280px) scale(0.82);
+        opacity: 0;
+        animation: title-in 2.4s cubic-bezier(0.16, 0.9, 0.2, 1) both;
+      }
+
+      .headline .word {
+        display: inline-block;
+        margin: 0 16px;
+        transform: translateY(80px);
+        opacity: 0;
+        animation: word-rise 0.72s cubic-bezier(0.16, 0.9, 0.2, 1) forwards;
+      }
+
+      .headline .word:nth-child(2) {
+        animation-delay: 0.1s;
+      }
+
+      .headline .word:nth-child(3) {
+        animation-delay: 0.2s;
+      }
+
+      .headline .word:nth-child(4) {
+        animation-delay: 0.3s;
+      }
+
+      .accent {
+        position: absolute;
+        width: 540px;
+        height: 540px;
+        border-radius: 999px;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%) translateZ(-220px);
+        background: radial-gradient(circle, color-mix(in srgb, var(--theme) 34%, transparent), transparent 62%);
+        opacity: 0;
+        animation: accent-in 2.4s ease-in-out both;
+      }
+
+      @keyframes screen-float {
+        0% {
+          opacity: 0;
+          transform: rotateX(12deg) rotateY(-16deg) translateZ(-220px) scale(0.86);
+        }
+        38%,
+        82% {
+          opacity: 1;
+          transform: rotateX(5deg) rotateY(-7deg) translateZ(-80px) scale(0.96);
+        }
+        100% {
+          opacity: 0.74;
+          transform: rotateX(2deg) rotateY(-4deg) translateZ(-10px) scale(1);
+        }
+      }
+
+      @keyframes title-in {
+        0% {
+          opacity: 0;
+          filter: blur(18px);
+          transform: rotateX(22deg) translateZ(-280px) scale(0.82);
+        }
+        42%,
+        80% {
+          opacity: 1;
+          filter: blur(0);
+          transform: rotateX(0deg) translateZ(0) scale(1);
+        }
+        100% {
+          opacity: 0.94;
+          transform: rotateX(-3deg) translateZ(70px) scale(1.025);
+        }
+      }
+
+      @keyframes word-rise {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes accent-in {
+        0% {
+          opacity: 0;
+          transform: translate(-50%, -50%) translateZ(-320px) scale(0.5);
+        }
+        44%,
+        76% {
+          opacity: 0.85;
+          transform: translate(-50%, -50%) translateZ(-180px) scale(1);
+        }
+        100% {
+          opacity: 0.4;
+          transform: translate(-50%, -50%) translateZ(-80px) scale(1.18);
+        }
+      }
+
+      @keyframes glow-line {
+        18% {
+          opacity: 0;
+          transform: translateY(-50%) scaleX(0.2);
+        }
+        48%,
+        70% {
+          opacity: 1;
+          transform: translateY(-50%) scaleX(1);
+        }
+        100% {
+          opacity: 0;
+          transform: translateY(-50%) scaleX(1.12);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="stage" data-composition-id="3d-hero-title" data-start="0" data-width="1920" data-height="1080" data-duration="2.4">
+      <div class="screen-bg"></div>
+      <div class="accent"></div>
+      <div class="glow-line"></div>
+      <div class="title-wrap">
+        <h1 class="headline" id="headline"></h1>
+      </div>
+    </div>
+    <script>
+      const params = new URLSearchParams(location.search);
+      const hfVariables =
+        window.__hyperframes && typeof window.__hyperframes.getVariables === "function"
+          ? window.__hyperframes.getVariables()
+          : {};
+      const headline = hfVariables.headline || params.get("headline") || "Plan your trip in seconds.";
+      const themeColor = hfVariables.themeColor || params.get("themeColor") || "#7357FF";
+      const backgroundImage = hfVariables.backgroundImage || params.get("backgroundImage") || "";
+
+      document.documentElement.style.setProperty("--theme", themeColor);
+      if (backgroundImage) {
+        document.documentElement.style.setProperty("--bg-image", `url("${backgroundImage}")`);
+      }
+
+      const words = headline.trim().split(/\s+/);
+      const title = document.getElementById("headline");
+      if (/[\u4e00-\u9fff]/.test(headline) && words.length === 1) {
+        const chunks = headline.length > 8 ? [headline.slice(0, 4), headline.slice(4, 8), headline.slice(8)] : [headline];
+        title.innerHTML = chunks.filter(Boolean).map((word) => `<span class="word">${word}</span>`).join("");
+      } else {
+        title.innerHTML = words.map((word) => `<span class="word">${word}</span>`).join("");
+      }
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["3d-hero-title"] = {
+        seek() {},
+        pause() {},
+      };
+    </script>
+  </body>
+</html>

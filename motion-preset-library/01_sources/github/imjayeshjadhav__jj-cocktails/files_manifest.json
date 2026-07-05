@@ -1,0 +1,38 @@
+{
+  "source_id": "source_0017",
+  "source_url": "https://github.com/imjayeshjadhav/JJ-Cocktails",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 856
+    },
+    {
+      "repo_path": "eslint.config.js",
+      "local_path": "files/eslint.config.js",
+      "bytes": 763
+    },
+    {
+      "repo_path": "src/App.jsx",
+      "local_path": "files/src/App.jsx",
+      "bytes": 624
+    },
+    {
+      "repo_path": "src/components/About.jsx",
+      "local_path": "files/src/components/About.jsx",
+      "bytes": 2827
+    },
+    {
+      "repo_path": "src/components/Art.jsx",
+      "local_path": "files/src/components/Art.jsx",
+      "bytes": 2647
+    },
+    {
+      "repo_path": "src/components/Cocktails.jsx",
+      "local_path": "files/src/components/Cocktails.jsx",
+      "bytes": 2225
+    }
+  ]
+}

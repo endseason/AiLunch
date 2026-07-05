@@ -1,0 +1,20 @@
+{
+  "id": "cta_logo_sting_001",
+  "name": "CTA Logo Sting",
+  "category": "scene",
+  "subcategory": "cta-scene",
+  "source_ids": [
+    "source_0050",
+    "source_0052"
+  ],
+  "duration": 2.4,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/cta_logo_sting_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/cta_logo_sting_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

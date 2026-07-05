@@ -1,0 +1,28 @@
+{
+  "source_id": "source_0053",
+  "source_url": "https://github.com/sarangnayak/hero-section-type1",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 5687
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 2639
+    },
+    {
+      "repo_path": "script.js",
+      "local_path": "files/script.js",
+      "bytes": 5773
+    },
+    {
+      "repo_path": "style.css",
+      "local_path": "files/style.css",
+      "bytes": 2888
+    }
+  ]
+}

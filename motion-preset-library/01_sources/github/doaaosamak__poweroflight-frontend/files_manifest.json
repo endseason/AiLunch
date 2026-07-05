@@ -1,0 +1,28 @@
+{
+  "source_id": "source_0030",
+  "source_url": "https://github.com/DoaaOsamaK/PowerOfLight-Frontend",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 729
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 611
+    },
+    {
+      "repo_path": "assets/main.js",
+      "local_path": "files/assets/main.js",
+      "bytes": 190
+    },
+    {
+      "repo_path": "assets/style.css",
+      "local_path": "files/assets/style.css",
+      "bytes": 1289
+    }
+  ]
+}

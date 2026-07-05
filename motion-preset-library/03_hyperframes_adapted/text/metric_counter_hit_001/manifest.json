@@ -1,0 +1,20 @@
+{
+  "id": "metric_counter_hit_001",
+  "name": "Metric Counter Hit",
+  "category": "text",
+  "subcategory": "metric-counter",
+  "source_ids": [
+    "source_0039",
+    "source_0026"
+  ],
+  "duration": 2.2,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/metric_counter_hit_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/metric_counter_hit_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

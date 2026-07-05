@@ -1,0 +1,16 @@
+{
+  "headline": "Every feature gets a proof shot",
+  "subtitle": "Layered product cards for feature reveal scenes.",
+  "eyebrow": "Product Feature Card Reveal",
+  "metric": "10x",
+  "brand_color": "#7C5CFF",
+  "accent_color": "#40E0D0",
+  "duration": 3.0,
+  "stagger": 0.07,
+  "card_one_title": "Input",
+  "card_one_body": "Raw product screen recording.",
+  "card_two_title": "Proof",
+  "card_two_body": "AI identifies the high-value moment.",
+  "card_three_title": "Output",
+  "card_three_body": "A polished launch-ready scene."
+}

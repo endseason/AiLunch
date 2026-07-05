@@ -1,0 +1,2700 @@
+{
+  "version": "0.1.0",
+  "updated_at": "2026-07-05",
+  "presets": [
+    {
+      "id": "text_3d_hero_title_local",
+      "name": "3D Hero Title Local",
+      "category": "text",
+      "subcategory": "depth-reveal",
+      "source_ids": [
+        "source_0001"
+      ],
+      "status": "adapted_local",
+      "best_for": [
+        "AI SaaS",
+        "developer tool",
+        "premium product launch",
+        "hero title"
+      ],
+      "visual_style": [
+        "premium dark tech",
+        "futuristic glass",
+        "cinematic"
+      ],
+      "motion_traits": [
+        "3D depth",
+        "word stagger",
+        "screen background",
+        "slow push"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "HyperFrames"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Plan your trip in seconds.",
+        "themeColor": "#7357FF",
+        "backgroundImage": "frame_01.png",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_3d_hero_title_local/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": true,
+      "license_note": "Internal local composition."
+    },
+    {
+      "id": "apple_minimal_reveal_001",
+      "name": "Apple Minimal Reveal",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0024",
+        "source_0010"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "premium product launch",
+        "hero title",
+        "value proposition"
+      ],
+      "visual_style": [
+        "Apple minimal",
+        "clean",
+        "premium"
+      ],
+      "motion_traits": [
+        "mask reveal",
+        "word stagger",
+        "soft blur",
+        "slow push"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 2.6,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "A clean reveal for premium product claims.",
+        "eyebrow": "Apple Minimal Reveal",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 2.6,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/apple_minimal_reveal_001/",
+      "preview_mp4": "04_previews/mp4/apple_minimal_reveal_001.mp4",
+      "thumbnail": "04_previews/thumbnails/apple_minimal_reveal_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "linear_saas_word_stagger_001",
+      "name": "Linear SaaS Word Stagger",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0013",
+        "source_0018"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "AI SaaS",
+        "developer tool",
+        "product launch",
+        "hero title"
+      ],
+      "visual_style": [
+        "Linear SaaS",
+        "Perplexity clean AI",
+        "premium"
+      ],
+      "motion_traits": [
+        "word stagger",
+        "clean easing",
+        "subtle scale"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Turn demos into launch videos",
+        "subtitle": "Calm staggered copy for SaaS product clarity.",
+        "eyebrow": "Linear SaaS Word Stagger",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 2.4,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/linear_saas_word_stagger_001/",
+      "preview_mp4": "04_previews/mp4/linear_saas_word_stagger_001.mp4",
+      "thumbnail": "04_previews/thumbnails/linear_saas_word_stagger_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "vercel_gradient_sweep_001",
+      "name": "Vercel Gradient Sweep",
+      "category": "text",
+      "subcategory": "liquid-gradient",
+      "source_ids": [
+        "source_0034",
+        "source_0031"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "developer tool",
+        "AI SaaS intro",
+        "hero title"
+      ],
+      "visual_style": [
+        "Vercel gradient",
+        "premium dark tech",
+        "futuristic glass"
+      ],
+      "motion_traits": [
+        "gradient sweep",
+        "mask reveal",
+        "glow pass"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 2.8,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Ship the story, not just the screen",
+        "subtitle": "A luminous sweep for developer-tool announcements.",
+        "eyebrow": "Vercel Gradient Sweep",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 2.8,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/vercel_gradient_sweep_001/",
+      "preview_mp4": "04_previews/mp4/vercel_gradient_sweep_001.mp4",
+      "thumbnail": "04_previews/thumbnails/vercel_gradient_sweep_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "runway_cinematic_type_001",
+      "name": "Runway Cinematic Type",
+      "category": "scene",
+      "subcategory": "hero-title",
+      "source_ids": [
+        "source_0003",
+        "source_0048"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "Runway cinematic",
+        "social hook",
+        "premium product launch"
+      ],
+      "visual_style": [
+        "Runway cinematic",
+        "premium dark tech",
+        "cinematic"
+      ],
+      "motion_traits": [
+        "large type",
+        "atmospheric background",
+        "slow reveal"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 3.2,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "The product moment, made cinematic",
+        "subtitle": "Large atmospheric title card for premium AI launches.",
+        "eyebrow": "Runway Cinematic Type",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 3.2,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/scene/runway_cinematic_type_001/",
+      "preview_mp4": "04_previews/mp4/runway_cinematic_type_001.mp4",
+      "thumbnail": "04_previews/thumbnails/runway_cinematic_type_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "ai_data_decode_001",
+      "name": "AI Data Decode",
+      "category": "text",
+      "subcategory": "character-decode",
+      "source_ids": [
+        "source_0047",
+        "source_0048"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "AI SaaS intro",
+        "developer tool demo",
+        "feature reveal"
+      ],
+      "visual_style": [
+        "Cyberpunk data",
+        "Premium dark tech",
+        "futuristic glass"
+      ],
+      "motion_traits": [
+        "character decode",
+        "data stream",
+        "scan line"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 2.6,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "AI agents assemble the cut",
+        "subtitle": "Decoded technical typography for intelligent workflows.",
+        "eyebrow": "AI Data Decode",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 2.6,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/ai_data_decode_001/",
+      "preview_mp4": "04_previews/mp4/ai_data_decode_001.mp4",
+      "thumbnail": "04_previews/thumbnails/ai_data_decode_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "cyberpunk_glitch_assemble_001",
+      "name": "Cyberpunk Glitch Assemble",
+      "category": "text",
+      "subcategory": "glitch-assemble",
+      "source_ids": [
+        "source_0042",
+        "source_0049"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "social hook",
+        "AI SaaS intro",
+        "developer tool demo"
+      ],
+      "visual_style": [
+        "Cyberpunk data",
+        "TikTok kinetic",
+        "premium dark tech"
+      ],
+      "motion_traits": [
+        "glitch",
+        "character assemble",
+        "RGB split"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 1.9,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Stop shipping quiet demos",
+        "subtitle": "Fast glitch assembly for social hooks and tech reveals.",
+        "eyebrow": "Cyberpunk Glitch Assemble",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 1.9,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/cyberpunk_glitch_assemble_001/",
+      "preview_mp4": "04_previews/mp4/cyberpunk_glitch_assemble_001.mp4",
+      "thumbnail": "04_previews/thumbnails/cyberpunk_glitch_assemble_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "founder_pitch_bold_hook_001",
+      "name": "Founder Pitch Bold Hook",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0008",
+        "source_0053"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "Founder Raw",
+        "social hook",
+        "product launch"
+      ],
+      "visual_style": [
+        "TikTok kinetic",
+        "Creator economy",
+        "clean"
+      ],
+      "motion_traits": [
+        "bold hook",
+        "line stack",
+        "fast impact"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 1.8,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Your demo has three seconds",
+        "subtitle": "A punchy founder-style hook for launch posts.",
+        "eyebrow": "Founder Pitch Bold Hook",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 1.8,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/founder_pitch_bold_hook_001/",
+      "preview_mp4": "04_previews/mp4/founder_pitch_bold_hook_001.mp4",
+      "thumbnail": "04_previews/thumbnails/founder_pitch_bold_hook_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "product_feature_card_reveal_001",
+      "name": "Product Feature Card Reveal",
+      "category": "scene",
+      "subcategory": "feature-reveal",
+      "source_ids": [
+        "source_0014",
+        "source_0011"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "feature reveal",
+        "app demo",
+        "AI SaaS"
+      ],
+      "visual_style": [
+        "Linear SaaS",
+        "Enterprise trust",
+        "premium"
+      ],
+      "motion_traits": [
+        "card reveal",
+        "UI emphasis",
+        "depth stack"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 3.0,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Every feature gets a proof shot",
+        "subtitle": "Layered product cards for feature reveal scenes.",
+        "eyebrow": "Product Feature Card Reveal",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 3.0,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/scene/product_feature_card_reveal_001/",
+      "preview_mp4": "04_previews/mp4/product_feature_card_reveal_001.mp4",
+      "thumbnail": "04_previews/thumbnails/product_feature_card_reveal_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "metric_counter_hit_001",
+      "name": "Metric Counter Hit",
+      "category": "text",
+      "subcategory": "metric-counter",
+      "source_ids": [
+        "source_0039",
+        "source_0026"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "metric proof",
+        "product launch",
+        "developer tool demo"
+      ],
+      "visual_style": [
+        "Stripe editorial",
+        "Enterprise trust",
+        "clean"
+      ],
+      "motion_traits": [
+        "number count",
+        "impact hit",
+        "proof label"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 2.2,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "10x faster edits",
+        "subtitle": "A proof-point counter hit for launch claims.",
+        "eyebrow": "Metric Counter Hit",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 2.2,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/metric_counter_hit_001/",
+      "preview_mp4": "04_previews/mp4/metric_counter_hit_001.mp4",
+      "thumbnail": "04_previews/thumbnails/metric_counter_hit_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "cta_logo_sting_001",
+      "name": "CTA Logo Sting",
+      "category": "scene",
+      "subcategory": "cta-scene",
+      "source_ids": [
+        "source_0050",
+        "source_0052"
+      ],
+      "status": "adapted",
+      "best_for": [
+        "CTA",
+        "product launch",
+        "AI SaaS"
+      ],
+      "visual_style": [
+        "premium",
+        "clean",
+        "futuristic glass"
+      ],
+      "motion_traits": [
+        "logo sting",
+        "CTA reveal",
+        "soft glow"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS animation",
+        "JavaScript",
+        "HyperFrames"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Create your launch video",
+        "subtitle": "Final CTA sting with brand glow and action line.",
+        "eyebrow": "CTA Logo Sting",
+        "metric": "10x",
+        "brand_color": "#7C5CFF",
+        "accent_color": "#40E0D0",
+        "duration": 2.4,
+        "stagger": 0.07,
+        "card_one_title": "Input",
+        "card_one_body": "Raw product screen recording.",
+        "card_two_title": "Proof",
+        "card_two_body": "AI identifies the high-value moment.",
+        "card_three_title": "Output",
+        "card_three_body": "A polished launch-ready scene."
+      },
+      "hyperframes_path": "03_hyperframes_adapted/scene/cta_logo_sting_001/",
+      "preview_mp4": "04_previews/mp4/cta_logo_sting_001.mp4",
+      "thumbnail": "04_previews/thumbnails/cta_logo_sting_001.png",
+      "commercial_safe": false,
+      "license_note": "Original rewrite; source-inspired. Mark commercial_safe only after source/license review and asset audit."
+    },
+    {
+      "id": "text_mask_reveal_timed_card_opening",
+      "name": "Timed-Card-Opening",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0002"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_timed_card_opening/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_retro_web",
+      "name": "Retro-web",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0003"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_retro_web/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_3d_text_scroll_animation",
+      "name": "3D-Text-Scroll-Animation",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0004"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_3d_text_scroll_animation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_rayban_website",
+      "name": "RayBan_website",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0005"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_rayban_website/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_real_estate_agency_website",
+      "name": "Real-Estate-Agency-Website",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0006"
+      ],
+      "status": "collected",
+      "best_for": [
+        "product launch",
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "GSAP",
+        "Canvas"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_real_estate_agency_website/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_creative_text_animation_using_html_c",
+      "name": "Creative-Text-Animation-Using-HTML-CSS-GSAP",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0007"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_creative_text_animation_using_html_c/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_gsap_text_opner_animation",
+      "name": "gsap-text-opner-animation",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0008"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_gsap_text_opner_animation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_marquee_text_animation",
+      "name": "marquee-text-animation",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0009"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_marquee_text_animation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_text_line_filling_animation_on_scrol",
+      "name": "Text-line-filling-animation-on-scroll-Day6-Of-100DaysOfCode",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0010"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_text_line_filling_animation_on_scrol/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_image_gallery",
+      "name": "image-gallery",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0011"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_image_gallery/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_gsap_cocktails",
+      "name": "gsap_cocktails",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0012"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "CSS",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_gsap_cocktails/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_gsap_class_based_split_text_plugin",
+      "name": "gsap-class-based-split-text-plugin",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0013"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_gsap_class_based_split_text_plugin/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_velvet_pour_landing_page",
+      "name": "velvet-pour-landing-page",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0014"
+      ],
+      "status": "collected",
+      "best_for": [
+        "product launch",
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "CSS",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_velvet_pour_landing_page/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_poppr_menuanimation",
+      "name": "Poppr-MenuAnimation",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0015"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "GSAP",
+        "SVG"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_poppr_menuanimation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_cocktails_bar",
+      "name": "cocktails-bar",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0016"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "CSS",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_cocktails_bar/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_jj_cocktails",
+      "name": "JJ-Cocktails",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0017"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "CSS",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_jj_cocktails/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_gsap_split_text",
+      "name": "gsap-split-text",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0018"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_gsap_split_text/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_gsap_p01",
+      "name": "gsap-p01",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0019"
+      ],
+      "status": "collected",
+      "best_for": [
+        "product launch",
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_gsap_p01/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_mojito_gsap",
+      "name": "mojito-gsap",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0020"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "CSS",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_mojito_gsap/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_torrents",
+      "name": "torrents",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0022"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "Canvas"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_torrents/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "background_gradient_grid_awwward_rebuild",
+      "name": "awwward-rebuild",
+      "category": "background",
+      "subcategory": "gradient-grid",
+      "source_ids": [
+        "source_0023"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "Premium dark tech",
+        "Futuristic glass"
+      ],
+      "motion_traits": [
+        "gradient grid"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "GSAP",
+        "Three.js",
+        "WebGL",
+        "Shader"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/background/background_gradient_grid_awwward_rebuild/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_stagger_text_reveal_animation_css",
+      "name": "Stagger-Text-Reveal-Animation-CSS",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0024"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "CSS"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_stagger_text_reveal_animation_css/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": true,
+      "license_note": "GitHub license: MIT License. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_history",
+      "name": "history",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0025"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "SVG"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_history/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_text_reveal",
+      "name": "Text-Reveal",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0026"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS",
+        "HTML"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_text_reveal/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_css_smoke_text_reveal_effects",
+      "name": "CSS-Smoke-Text-Reveal-Effects",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0027"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS",
+        "HTML",
+        "TypeScript"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_css_smoke_text_reveal_effects/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_gta6gasp",
+      "name": "Gta6GASP",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0028"
+      ],
+      "status": "collected",
+      "best_for": [
+        "product launch",
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "CSS",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_gta6gasp/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_my_details",
+      "name": "My-Details",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0029"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_my_details/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_poweroflight_frontend",
+      "name": "PowerOfLight-Frontend",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0030"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_poweroflight_frontend/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_waterwave_animation",
+      "name": "waterwave-animation",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0031"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS",
+        "TypeScript"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_waterwave_animation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: Other. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_water_wave_animation",
+      "name": "water-wave-animation",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0032"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_water_wave_animation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_wave_water_text_animation",
+      "name": "Wave-Water-text-animation",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0033"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS",
+        "TypeScript"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_wave_water_text_animation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": true,
+      "license_note": "GitHub license: MIT License. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_fluid_text_animation",
+      "name": "Fluid-Text-Animation",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0034"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "Cyberpunk data"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_fluid_text_animation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_jobyaviation_menuanimation",
+      "name": "JobyAviation-MenuAnimation",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0035"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_jobyaviation_menuanimation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_typewriter_command_krunk_css",
+      "name": "krunk-css",
+      "category": "text",
+      "subcategory": "typewriter-command",
+      "source_ids": [
+        "source_0036"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "typewriter command"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "SVG",
+        "Canvas"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_typewriter_command_krunk_css/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_animation_texte_clip_path",
+      "name": "Animation-texte-clip-path",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0037"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_animation_texte_clip_path/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_css_clip_path_text_animation",
+      "name": "css-clip-path-text-animation",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0038"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_css_clip_path_text_animation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_mask_reveal_css3_split_loading_text_animation",
+      "name": "CSS3-Split-Loading-Text-Animation",
+      "category": "text",
+      "subcategory": "mask-reveal",
+      "source_ids": [
+        "source_0039"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "mask reveal"
+      ],
+      "tech_stack": [
+        "CSS"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_mask_reveal_css3_split_loading_text_animation/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_kinetic_typography_javascript",
+      "name": "kinetic-typography-javascript",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0040"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "TypeScript"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_kinetic_typography_javascript/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_kinetic_typography_3",
+      "name": "kinetic-typography-3",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0041"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "Canvas"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_kinetic_typography_3/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_textpression",
+      "name": "textpression",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0042"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_textpression/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": true,
+      "license_note": "GitHub license: MIT License. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_kinetic_typography_4",
+      "name": "kinetic-typography-4",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0043"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "Canvas"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_kinetic_typography_4/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_kinetic_typography_2",
+      "name": "kinetic-typography-2",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0044"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "Canvas"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_kinetic_typography_2/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_kinetic_typography_6",
+      "name": "kinetic-typography-6",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0045"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "Canvas"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_kinetic_typography_6/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_kinetic_typography_1",
+      "name": "kinetic-typography-1",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0046"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "Canvas"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_kinetic_typography_1/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_interactive_tutorial_particleletter",
+      "name": "Interactive_Tutorial_ParticleLetter",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0047"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "Cyberpunk data"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_interactive_tutorial_particleletter/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "background_gradient_grid_webgl_kinetic_typography_exploration",
+      "name": "Webgl-Kinetic-Typography-Exploration",
+      "category": "background",
+      "subcategory": "gradient-grid",
+      "source_ids": [
+        "source_0048"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "Premium dark tech",
+        "Futuristic glass"
+      ],
+      "motion_traits": [
+        "gradient grid"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "WebGL"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/background/background_gradient_grid_webgl_kinetic_typography_exploration/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_kinetics",
+      "name": "kinetics",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0049"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_kinetics/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "background_gradient_grid_sheryjs",
+      "name": "sheryjs",
+      "category": "background",
+      "subcategory": "gradient-grid",
+      "source_ids": [
+        "source_0050"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "Premium dark tech",
+        "Futuristic glass"
+      ],
+      "motion_traits": [
+        "gradient grid"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "TypeScript",
+        "Three.js"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/background/background_gradient_grid_sheryjs/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": true,
+      "license_note": "GitHub license: MIT License. Adaptation and asset review required."
+    },
+    {
+      "id": "background_gradient_grid_amazon_sumerian_hosts",
+      "name": "amazon-sumerian-hosts",
+      "category": "background",
+      "subcategory": "gradient-grid",
+      "source_ids": [
+        "source_0051"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "Premium dark tech",
+        "Futuristic glass"
+      ],
+      "motion_traits": [
+        "gradient grid"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "TypeScript",
+        "Three.js",
+        "WebGL"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/background/background_gradient_grid_amazon_sumerian_hosts/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: MIT No Attribution. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_gsap_cocktails_getahunabr",
+      "name": "gsap_cocktails (getahunabr)",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0021"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "product launch"
+      ],
+      "visual_style": [
+        "clean",
+        "premium"
+      ],
+      "motion_traits": [
+        "word stagger",
+        "gsap timeline"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "GSAP",
+        "HTML",
+        "CSS"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_gsap_cocktails_getahunabr/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_word_stagger_animated_pre_loader",
+      "name": "Animated-Pre-Loader",
+      "category": "text",
+      "subcategory": "word-stagger",
+      "source_ids": [
+        "source_0052"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "word stagger"
+      ],
+      "tech_stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_word_stagger_animated_pre_loader/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    },
+    {
+      "id": "text_kinetic_stack_hero_section_type1",
+      "name": "hero-section-type1",
+      "category": "text",
+      "subcategory": "kinetic-stack",
+      "source_ids": [
+        "source_0053"
+      ],
+      "status": "collected",
+      "best_for": [
+        "hero title",
+        "app demo"
+      ],
+      "visual_style": [
+        "clean"
+      ],
+      "motion_traits": [
+        "kinetic stack"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "GSAP"
+      ],
+      "duration_default": 2.4,
+      "aspect_ratios_supported": [
+        "16:9"
+      ],
+      "editable_params": {
+        "headline": "Launch faster with AI agents",
+        "subtitle": "From screen recording to cinematic product video",
+        "brand_color": "#7C5CFF",
+        "duration": 2.4
+      },
+      "hyperframes_path": "03_hyperframes_adapted/text/text_kinetic_stack_hero_section_type1/",
+      "preview_mp4": "",
+      "thumbnail": "",
+      "commercial_safe": false,
+      "license_note": "GitHub license: unknown. Adaptation and asset review required."
+    }
+  ]
+}

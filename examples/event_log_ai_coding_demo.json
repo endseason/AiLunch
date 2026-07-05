@@ -1,0 +1,87 @@
+{
+  "source_video": "sample_ai_coding_tool_recording.mp4",
+  "video_duration_sec": 47.2,
+  "events": [
+    {
+      "event_id": "evt_001",
+      "timestamp_start": 0.8,
+      "timestamp_end": 2.1,
+      "type": "context_setup",
+      "description": "代码编辑器打开，左侧文件树为空，右侧是产品需求输入区",
+      "ui_region": {"x": 0, "y": 0, "w": 1280, "h": 720},
+      "significance": "medium"
+    },
+    {
+      "event_id": "evt_002",
+      "timestamp_start": 2.1,
+      "timestamp_end": 4.3,
+      "type": "text_input",
+      "description": "用户在输入框粘贴一段产品需求文本",
+      "ui_region": {"x": 120, "y": 340, "w": 600, "h": 80},
+      "significance": "medium"
+    },
+    {
+      "event_id": "evt_003",
+      "timestamp_start": 4.3,
+      "timestamp_end": 9.8,
+      "type": "wait_loading",
+      "description": "AI生成中，界面显示加载动画",
+      "ui_region": {"x": 460, "y": 280, "w": 360, "h": 180},
+      "significance": "low"
+    },
+    {
+      "event_id": "evt_004",
+      "timestamp_start": 9.8,
+      "timestamp_end": 11.2,
+      "type": "result_reveal",
+      "description": "生成结果出现，代码文件树展开",
+      "ui_region": {"x": 0, "y": 0, "w": 1280, "h": 720},
+      "significance": "high"
+    },
+    {
+      "event_id": "evt_005",
+      "timestamp_start": 11.2,
+      "timestamp_end": 18.6,
+      "type": "navigation",
+      "description": "用户依次打开生成的前端组件、API路由和数据库schema",
+      "ui_region": {"x": 0, "y": 0, "w": 1280, "h": 720},
+      "significance": "medium"
+    },
+    {
+      "event_id": "evt_006",
+      "timestamp_start": 18.6,
+      "timestamp_end": 24.4,
+      "type": "wait_loading",
+      "description": "应用启动构建，终端滚动显示依赖安装和编译日志",
+      "ui_region": {"x": 0, "y": 420, "w": 1280, "h": 300},
+      "significance": "low"
+    },
+    {
+      "event_id": "evt_007",
+      "timestamp_start": 24.4,
+      "timestamp_end": 29.0,
+      "type": "result_reveal",
+      "description": "浏览器打开本地应用，完整产品界面可交互",
+      "ui_region": {"x": 0, "y": 0, "w": 1280, "h": 720},
+      "significance": "high"
+    },
+    {
+      "event_id": "evt_008",
+      "timestamp_start": 29.0,
+      "timestamp_end": 35.5,
+      "type": "user_action",
+      "description": "用户点击新增项目并保存，界面实时更新列表",
+      "ui_region": {"x": 780, "y": 120, "w": 360, "h": 420},
+      "significance": "high"
+    },
+    {
+      "event_id": "evt_009",
+      "timestamp_start": 35.5,
+      "timestamp_end": 39.0,
+      "type": "final_state",
+      "description": "最终界面展示生成后的完整产品和示例数据",
+      "ui_region": {"x": 0, "y": 0, "w": 1280, "h": 720},
+      "significance": "high"
+    }
+  ]
+}

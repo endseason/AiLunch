@@ -1,0 +1,20 @@
+{
+  "id": "apple_minimal_reveal_001",
+  "name": "Apple Minimal Reveal",
+  "category": "text",
+  "subcategory": "mask-reveal",
+  "source_ids": [
+    "source_0024",
+    "source_0010"
+  ],
+  "duration": 2.6,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/apple_minimal_reveal_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/apple_minimal_reveal_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

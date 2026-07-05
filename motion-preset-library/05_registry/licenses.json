@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0",
+  "updated_at": "2026-07-04",
+  "commercial_states": [
+    {
+      "id": "commercial_safe",
+      "label": "Commercial safe",
+      "description": "Confirmed safe for commercial work under license or original authorship."
+    },
+    {
+      "id": "reference_only",
+      "label": "Reference only",
+      "description": "Can be studied for motion language but cannot be directly reused."
+    },
+    {
+      "id": "unknown",
+      "label": "Unknown",
+      "description": "License is unclear. Do not use in commercial renders."
+    }
+  ],
+  "preferred_licenses": ["MIT", "Apache-2.0", "CC0", "BSD-2-Clause", "BSD-3-Clause", "internal"],
+  "default_rules": [
+    "Record source URL, creator, license, local path, and download date for every source.",
+    "Treat CodePen, Dribbble, Behance, and brand showcases as reference_only unless license is explicit.",
+    "Verify GitHub, Lottie, SVG, and Rive licenses before reuse.",
+    "Do not copy brand logos, product UI, illustrations, or full compositions into customer work without permission.",
+    "Prefer original rewrites inspired by motion principles for commercial presets."
+  ]
+}
+

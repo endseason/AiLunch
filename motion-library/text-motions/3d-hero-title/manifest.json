@@ -1,0 +1,15 @@
+{
+  "id": "3d-hero-title",
+  "type": "text_motion",
+  "name": "3D Hero Title",
+  "compatible_styles": ["apple-keynote", "ai-agent-tech"],
+  "recommended_scene_roles": ["hook", "claim", "cta"],
+  "duration": 2.4,
+  "preview": "/motion-library/text-motions/3d-hero-title/preview.webm",
+  "composition": "/motion-library/text-motions/3d-hero-title/index.html",
+  "variables": {
+    "headline": "Plan your trip in seconds.",
+    "themeColor": "#7357FF",
+    "backgroundImage": "frame_01.png"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "source_0050",
+  "source_url": "https://github.com/sheryianscodingschool/sheryjs",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "examples/nodeExample/readme.md",
+      "local_path": "files/examples/nodeExample/readme.md",
+      "bytes": 2400
+    },
+    {
+      "repo_path": "readme.md",
+      "local_path": "files/readme.md",
+      "bytes": 17598
+    },
+    {
+      "repo_path": "examples/nodeExample/src/index.html",
+      "local_path": "files/examples/nodeExample/src/index.html",
+      "bytes": 869
+    },
+    {
+      "repo_path": "examples/Image Effects/style.css",
+      "local_path": "files/examples/Image_Effects/style.css",
+      "bytes": 3585
+    },
+    {
+      "repo_path": "examples/nodeExample/src/index.js",
+      "local_path": "files/examples/nodeExample/src/index.js",
+      "bytes": 2856
+    },
+    {
+      "repo_path": "examples/nodeExample/src/styles.css",
+      "local_path": "files/examples/nodeExample/src/styles.css",
+      "bytes": 452
+    },
+    {
+      "repo_path": "examples/nodeExample/webpack.config.js",
+      "local_path": "files/examples/nodeExample/webpack.config.js",
+      "bytes": 1493
+    }
+  ]
+}

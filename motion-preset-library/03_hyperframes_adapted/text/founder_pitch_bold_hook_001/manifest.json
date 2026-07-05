@@ -1,0 +1,20 @@
+{
+  "id": "founder_pitch_bold_hook_001",
+  "name": "Founder Pitch Bold Hook",
+  "category": "text",
+  "subcategory": "kinetic-stack",
+  "source_ids": [
+    "source_0008",
+    "source_0053"
+  ],
+  "duration": 1.8,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/founder_pitch_bold_hook_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/founder_pitch_bold_hook_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

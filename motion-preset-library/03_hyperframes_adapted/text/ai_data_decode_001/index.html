@@ -1,0 +1,304 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Data Decode</title>
+    <style>
+      :root {
+        --brand: #7c5cff;
+        --accent: #40e0d0;
+        --bg: #080a0f;
+        --fg: #ffffff;
+        --muted: rgba(255,255,255,.68);
+      }
+      html, body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: var(--bg);
+        font-family: Inter, "SF Pro Display", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      }
+      @font-face {
+        font-family: "PingFang SC";
+        src: local("PingFang SC");
+      }
+      #stage {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        color: var(--fg);
+        background:
+          radial-gradient(circle at 18% 20%, color-mix(in srgb, var(--brand) 36%, transparent), transparent 28%),
+          radial-gradient(circle at 82% 24%, rgba(64,224,208,.22), transparent 25%),
+          linear-gradient(135deg, #10131b 0%, #090b10 58%, #121720 100%);
+      }
+      .grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px);
+        background-size: 80px 80px;
+        mask-image: linear-gradient(to bottom, rgba(0,0,0,.9), transparent 82%);
+        opacity: .38;
+      }
+      .orb {
+        position: absolute;
+        width: 640px;
+        height: 640px;
+        border-radius: 50%;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        background: radial-gradient(circle, color-mix(in srgb, var(--brand) 40%, transparent), transparent 66%);
+        filter: blur(2px);
+        opacity: .52;
+        animation: pulse var(--duration, 2.4s) ease-in-out both;
+      }
+      .wrap {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        padding: 120px;
+        text-align: center;
+      }
+      .content {
+        position: relative;
+        max-width: 1320px;
+      }
+     .eyebrow {
+       display: inline-flex;
+       align-items: center;
+       gap: 12px;
+       padding: 13px 22px;
+       border: 1px solid rgba(255,255,255,.18);
+       border-radius: 999px;
+       color: var(--muted);
+       font-size: 26px;
+       opacity: 0;
+       transform: translateY(22px);
+       animation: fadeUp .55s ease-out .18s forwards;
+     }
+     .eyebrow[data-empty="true"] {
+       display: none;
+     }
+     .eyebrow::before {
+        content: "";
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--accent);
+        box-shadow: 0 0 24px var(--accent);
+      }
+      h1 {
+        margin: 34px 0 0;
+        font-size: 112px;
+        line-height: 1.02;
+        letter-spacing: 0;
+        font-weight: 850;
+        text-wrap: balance;
+      }
+      .word {
+        display: inline-block;
+        margin: 0 15px;
+        opacity: 0;
+        transform: translateY(82px) scale(.94);
+        filter: blur(18px);
+        animation: wordIn .72s cubic-bezier(.16,.9,.2,1) forwards;
+      }
+      .subtitle {
+        max-width: 920px;
+        margin: 34px auto 0;
+        color: var(--muted);
+        font-size: 34px;
+        line-height: 1.28;
+        opacity: 0;
+        transform: translateY(24px);
+        animation: fadeUp .62s ease-out 1.05s forwards;
+      }
+      .cards {
+        display: none;
+        margin-top: 56px;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .card {
+        min-height: 150px;
+        padding: 30px;
+        text-align: left;
+        border: 1px solid rgba(255,255,255,.16);
+        border-radius: 24px;
+        background: rgba(255,255,255,.08);
+        transform: translateY(60px) rotateX(16deg);
+        opacity: 0;
+        animation: cardIn .65s cubic-bezier(.16,.9,.2,1) forwards;
+      }
+      .card strong {
+        display: block;
+        font-size: 36px;
+        margin-bottom: 10px;
+      }
+      .card span {
+        color: var(--muted);
+        font-size: 24px;
+        line-height: 1.35;
+      }
+      .metric-value {
+        display: none;
+        font-size: 190px;
+        font-weight: 900;
+        line-height: .95;
+        margin-top: 16px;
+        color: var(--fg);
+        text-shadow: 0 0 80px color-mix(in srgb, var(--brand) 46%, transparent);
+      }
+      .logo {
+        display: none;
+        width: 150px;
+        height: 150px;
+        margin: 0 auto 34px;
+        border-radius: 34px;
+        background:
+          linear-gradient(135deg, rgba(255,255,255,.92), rgba(255,255,255,.28)),
+          linear-gradient(135deg, var(--brand), var(--accent));
+        box-shadow: 0 30px 100px color-mix(in srgb, var(--brand) 46%, transparent);
+        transform: scale(.7) rotate(-12deg);
+        opacity: 0;
+        animation: logoIn .72s cubic-bezier(.16,.9,.2,1) .14s forwards;
+      }
+
+      body.minimal #stage { background: #f6f7fb; color: #101217; }
+      body.minimal #stage .grid { opacity: .16; background-image: linear-gradient(rgba(0,0,0,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.06) 1px, transparent 1px); }
+      body.minimal #stage .orb { opacity: .18; }
+      body.minimal .subtitle, body.minimal .eyebrow { color: rgba(10,12,18,.62); }
+      body.minimal .word { clip-path: inset(0 0 100% 0); animation-name: maskWord; filter: none; }
+      body.linear #stage { background: linear-gradient(135deg,#0f1117,#151821 58%,#0c0e13); }
+      body.linear h1 { font-size: 104px; font-weight: 780; }
+      body.gradient h1 { background: linear-gradient(90deg,#fff,#9be7ff,var(--brand),#fff); -webkit-background-clip: text; color: transparent; background-size: 240% 100%; animation: gradientText 2.8s ease-in-out both; }
+      body.gradient .word { filter: none; }
+      body.cinematic #stage { background: radial-gradient(circle at 50% 44%, rgba(255,255,255,.16), transparent 28%), linear-gradient(135deg,#050608,#171113,#090a0d); }
+      body.cinematic h1 { font-size: 126px; letter-spacing: 0; text-transform: uppercase; }
+      body.decode #stage::after { content:""; position:absolute; inset:0; background: repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, transparent 1px 6px); opacity:.3; animation: scan 2.6s linear both; }
+      body.decode .word { font-family: "SF Mono", ui-monospace, Menlo, monospace; animation-name: decodeIn; }
+      body.glitch h1 { text-shadow: 5px 0 #ff3b8d, -5px 0 #34d6ff; }
+      body.glitch .word { animation-name: glitchIn; filter: none; }
+      body.bold #stage { background: #f7f3ea; color: #111; }
+      body.bold h1 { font-size: 130px; line-height: .95; text-transform: uppercase; }
+      body.bold .subtitle, body.bold .eyebrow { color: rgba(0,0,0,.66); }
+      body.bold .orb, body.bold .grid { display:none; }
+      body.cards .cards { display: grid; }
+      body.cards .card:nth-child(1) { animation-delay: .8s; }
+      body.cards .card:nth-child(2) { animation-delay: 1s; }
+      body.cards .card:nth-child(3) { animation-delay: 1.2s; }
+      body.metric .metric-value { display:block; animation: metricHit .85s cubic-bezier(.16,.9,.2,1) .52s both; }
+      body.metric h1 { font-size: 72px; color: var(--muted); }
+      body.cta .logo { display:block; }
+      body.cta h1 { font-size: 96px; }
+
+      @keyframes wordIn {
+        to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+      }
+      @keyframes maskWord {
+        to { opacity: 1; transform: translateY(0) scale(1); clip-path: inset(0 0 0 0); }
+      }
+      @keyframes decodeIn {
+        0% { opacity: 0; transform: translateY(38px); filter: blur(10px); }
+        40% { opacity: .55; text-shadow: 0 0 26px var(--accent); }
+        100% { opacity: 1; transform: translateY(0); filter: blur(0); }
+      }
+      @keyframes glitchIn {
+        0% { opacity: 0; transform: translateX(-18px) skewX(-10deg); }
+        32% { opacity: 1; transform: translateX(12px) skewX(8deg); }
+        46% { transform: translateX(-8px) skewX(-4deg); }
+        100% { opacity: 1; transform: translateX(0) skewX(0); }
+      }
+      @keyframes fadeUp {
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes pulse {
+        0% { opacity: 0; transform: translate(-50%, -50%) scale(.7); }
+        55% { opacity: .55; }
+        100% { transform: translate(-50%, -50%) scale(1.16); }
+      }
+      @keyframes gradientText {
+        from { background-position: 100% 0; }
+        to { background-position: 0 0; }
+      }
+      @keyframes scan {
+        from { transform: translateY(-80px); }
+        to { transform: translateY(80px); }
+      }
+      @keyframes cardIn {
+        to { opacity: 1; transform: translateY(0) rotateX(0); }
+      }
+      @keyframes metricHit {
+        0% { opacity: 0; transform: scale(.72); filter: blur(18px); }
+        68% { opacity: 1; transform: scale(1.06); filter: blur(0); }
+        100% { opacity: 1; transform: scale(1); }
+      }
+      @keyframes logoIn {
+        to { opacity: 1; transform: scale(1) rotate(0); }
+      }
+    </style>
+  </head>
+  <body class="decode">
+    <div id="stage" data-composition-id="ai_data_decode_001" data-width="1920" data-height="1080" data-duration="2.6" data-start="0">
+      <div class="grid"></div>
+      <div class="orb"></div>
+      <div class="wrap">
+        <div class="content">
+          <div class="logo"></div>
+          <div class="eyebrow" id="eyebrow"></div>
+          <h1 id="headline"></h1>
+          <div class="metric-value" id="metricValue"></div>
+          <p class="subtitle" id="subtitle"></p>
+          <div class="cards">
+            <div class="card"><strong id="cardOneTitle"></strong><span id="cardOneBody"></span></div>
+            <div class="card"><strong id="cardTwoTitle"></strong><span id="cardTwoBody"></span></div>
+            <div class="card"><strong id="cardThreeTitle"></strong><span id="cardThreeBody"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      const defaults = {"headline": "AI agents assemble the cut", "subtitle": "Decoded technical typography for intelligent workflows.", "eyebrow": "AI Data Decode", "metric": "10x", "brand_color": "#7C5CFF", "accent_color": "#40E0D0", "duration": 2.6, "stagger": 0.07, "card_one_title": "Input", "card_one_body": "Raw product screen recording.", "card_two_title": "Proof", "card_two_body": "AI identifies the high-value moment.", "card_three_title": "Output", "card_three_body": "A polished launch-ready scene."};
+      function getVars() {
+        const runtime = window.__hyperframes && window.__hyperframes.getVariables ? window.__hyperframes.getVariables() : {};
+        const params = new URLSearchParams(location.search);
+        const query = Object.fromEntries(params.entries());
+        return {...defaults, ...runtime, ...query};
+      }
+      const vars = getVars();
+      document.documentElement.style.setProperty("--brand", vars.brand_color || vars.themeColor || defaults.brand_color);
+      document.documentElement.style.setProperty("--accent", vars.accent_color || defaults.accent_color);
+      document.documentElement.style.setProperty("--duration", (vars.duration || defaults.duration) + "s");
+     document.getElementById("eyebrow").textContent = vars.eyebrow || defaults.eyebrow;
+     const eb = document.getElementById("eyebrow");
+     if (!eb.textContent.trim()) eb.setAttribute("data-empty", "true");
+     document.getElementById("subtitle").textContent = vars.subtitle || defaults.subtitle;
+      document.getElementById("metricValue").textContent = vars.metric || defaults.metric;
+      document.getElementById("cardOneTitle").textContent = vars.card_one_title || "Input";
+      document.getElementById("cardOneBody").textContent = vars.card_one_body || "Drop in the raw screen recording.";
+      document.getElementById("cardTwoTitle").textContent = vars.card_two_title || "Analyze";
+      document.getElementById("cardTwoBody").textContent = vars.card_two_body || "Find the proof moments automatically.";
+      document.getElementById("cardThreeTitle").textContent = vars.card_three_title || "Launch";
+      document.getElementById("cardThreeBody").textContent = vars.card_three_body || "Render a polished launch sequence.";
+      const headline = (vars.headline || defaults.headline).trim();
+      const words = headline.split(/\s+/);
+      document.getElementById("headline").innerHTML = words.map((word, index) => {
+        const delay = Math.min(index * (Number(vars.stagger || defaults.stagger) || 0.07), 0.72);
+        return `<span class="word" style="animation-delay:${delay}s">${word}</span>`;
+      }).join(" ");
+      window.__timelines = window.__timelines || {};
+      window.__timelines["ai_data_decode_001"] = {
+        seek() {},
+        pause() {},
+        play() {}
+      };
+    </script>
+  </body>
+</html>

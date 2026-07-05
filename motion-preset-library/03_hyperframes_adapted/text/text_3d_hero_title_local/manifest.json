@@ -1,0 +1,13 @@
+{
+  "id": "text_3d_hero_title_local",
+  "name": "3D Hero Title Local",
+  "category": "text",
+  "subcategory": "depth-reveal",
+  "duration": 2.4,
+  "aspect_ratios_supported": ["16:9"],
+  "composition": "../../../../motion-library/text-motions/3d-hero-title/composition.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "",
+  "preview_webm": "../../../../motion-library/text-motions/3d-hero-title/preview.webm",
+  "thumbnail": ""
+}

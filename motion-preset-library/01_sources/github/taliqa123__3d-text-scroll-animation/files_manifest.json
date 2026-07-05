@@ -1,0 +1,23 @@
+{
+  "source_id": "source_0004",
+  "source_url": "https://github.com/Taliqa123/3D-Text-Scroll-Animation",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 2406
+    },
+    {
+      "repo_path": "script.js",
+      "local_path": "files/script.js",
+      "bytes": 658
+    },
+    {
+      "repo_path": "style.css",
+      "local_path": "files/style.css",
+      "bytes": 2464
+    }
+  ]
+}

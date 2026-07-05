@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-07-04",
+  "total": 3,
+  "ok": 1,
+  "with_files": 1,
+  "results": [
+    {
+      "source_id": "source_0022",
+      "status": "tree_failed"
+    },
+    {
+      "source_id": "source_0036",
+      "status": "tree_failed"
+    },
+    {
+      "source_id": "source_0053",
+      "status": "ok",
+      "files": 4
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "source_0023",
+  "source_url": "https://github.com/MAGGIx1404/awwward-rebuild",
+  "default_branch": "master",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 357
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 6929
+    },
+    {
+      "repo_path": "css/about.css",
+      "local_path": "files/css/about.css",
+      "bytes": 7362
+    },
+    {
+      "repo_path": "css/contact.css",
+      "local_path": "files/css/contact.css",
+      "bytes": 2528
+    },
+    {
+      "repo_path": "css/nav.css",
+      "local_path": "files/css/nav.css",
+      "bytes": 5666
+    },
+    {
+      "repo_path": "css/portfolio.css",
+      "local_path": "files/css/portfolio.css",
+      "bytes": 3516
+    },
+    {
+      "repo_path": "css/style.css",
+      "local_path": "files/css/style.css",
+      "bytes": 4207
+    }
+  ]
+}

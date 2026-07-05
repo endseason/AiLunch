@@ -1,0 +1,43 @@
+{
+  "source_id": "source_0019",
+  "source_url": "https://github.com/droid85real/gsap-p01",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 1310
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 364
+    },
+    {
+      "repo_path": "constants/index.js",
+      "local_path": "files/constants/index.js",
+      "bytes": 3608
+    },
+    {
+      "repo_path": "src/App.jsx",
+      "local_path": "files/src/App.jsx",
+      "bytes": 702
+    },
+    {
+      "repo_path": "src/components/About.jsx",
+      "local_path": "files/src/components/About.jsx",
+      "bytes": 2725
+    },
+    {
+      "repo_path": "src/components/Art.jsx",
+      "local_path": "files/src/components/Art.jsx",
+      "bytes": 2456
+    },
+    {
+      "repo_path": "src/components/Cocktails.jsx",
+      "local_path": "files/src/components/Cocktails.jsx",
+      "bytes": 1888
+    }
+  ]
+}

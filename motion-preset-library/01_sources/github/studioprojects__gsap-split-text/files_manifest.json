@@ -1,0 +1,33 @@
+{
+  "source_id": "source_0018",
+  "source_url": "https://github.com/studioprojects/gsap-split-text",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 719
+    },
+    {
+      "repo_path": "css/main.css",
+      "local_path": "files/css/main.css",
+      "bytes": 873
+    },
+    {
+      "repo_path": "js/SplitText.min.js",
+      "local_path": "files/js/SplitText.min.js",
+      "bytes": 15590
+    },
+    {
+      "repo_path": "js/gsap.min.js",
+      "local_path": "files/js/gsap.min.js",
+      "bytes": 65262
+    },
+    {
+      "repo_path": "js/main.js",
+      "local_path": "files/js/main.js",
+      "bytes": 533
+    }
+  ]
+}

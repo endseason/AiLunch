@@ -1,0 +1,38 @@
+{
+  "source_id": "source_0048",
+  "source_url": "https://github.com/ryan-shirley/Webgl-Kinetic-Typography-Exploration",
+  "default_branch": "master",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 41
+    },
+    {
+      "repo_path": "02. Cube made of spheres/index.html",
+      "local_path": "files/02._Cube_made_of_spheres/index.html",
+      "bytes": 396
+    },
+    {
+      "repo_path": "03. Trace type in 3d/index.html",
+      "local_path": "files/03._Trace_type_in_3d/index.html",
+      "bytes": 560
+    },
+    {
+      "repo_path": "05. Filled Text Agents/index.html",
+      "local_path": "files/05._Filled_Text_Agents/index.html",
+      "bytes": 569
+    },
+    {
+      "repo_path": "06. Animated Words/index.html",
+      "local_path": "files/06._Animated_Words/index.html",
+      "bytes": 653
+    },
+    {
+      "repo_path": "01. Inital 3d spheres/sketch.js",
+      "local_path": "files/01._Inital_3d_spheres/sketch.js",
+      "bytes": 2154
+    }
+  ]
+}

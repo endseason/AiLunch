@@ -1,0 +1,18 @@
+{
+  "source_id": "source_0052",
+  "source_url": "https://github.com/Usmantanoli252/Animated-Pre-Loader",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 197
+    },
+    {
+      "repo_path": "script.js",
+      "local_path": "files/script.js",
+      "bytes": 300
+    }
+  ]
+}

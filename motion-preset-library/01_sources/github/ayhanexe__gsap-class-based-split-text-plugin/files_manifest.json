@@ -1,0 +1,48 @@
+{
+  "source_id": "source_0013",
+  "source_url": "https://github.com/ayhanexe/gsap-class-based-split-text-plugin",
+  "default_branch": "master",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 949
+    },
+    {
+      "repo_path": "example.js",
+      "local_path": "files/example.js",
+      "bytes": 529
+    },
+    {
+      "repo_path": "otherLibs/gsap/CSSPlugin.js",
+      "local_path": "files/otherLibs/gsap/CSSPlugin.js",
+      "bytes": 49998
+    },
+    {
+      "repo_path": "otherLibs/gsap/CSSRulePlugin.js",
+      "local_path": "files/otherLibs/gsap/CSSRulePlugin.js",
+      "bytes": 3140
+    },
+    {
+      "repo_path": "otherLibs/gsap/CustomEase.js",
+      "local_path": "files/otherLibs/gsap/CustomEase.js",
+      "bytes": 9854
+    },
+    {
+      "repo_path": "otherLibs/gsap/Draggable.js",
+      "local_path": "files/otherLibs/gsap/Draggable.js",
+      "bytes": 87067
+    },
+    {
+      "repo_path": "otherLibs/gsap/EasePack.js",
+      "local_path": "files/otherLibs/gsap/EasePack.js",
+      "bytes": 4796
+    },
+    {
+      "repo_path": "otherLibs/gsap/EaselPlugin.js",
+      "local_path": "files/otherLibs/gsap/EaselPlugin.js",
+      "bytes": 7988
+    }
+  ]
+}

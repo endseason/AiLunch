@@ -1,0 +1,28 @@
+{
+  "source_id": "source_0033",
+  "source_url": "https://github.com/jaquearaujo906/Wave-Water-text-animation",
+  "default_branch": "master",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 183
+    },
+    {
+      "repo_path": "LICENSE",
+      "local_path": "files/LICENSE",
+      "bytes": 1074
+    },
+    {
+      "repo_path": "src/index.html",
+      "local_path": "files/src/index.html",
+      "bytes": 371
+    },
+    {
+      "repo_path": "src/styles.css",
+      "local_path": "files/src/styles.css",
+      "bytes": 1093
+    }
+  ]
+}

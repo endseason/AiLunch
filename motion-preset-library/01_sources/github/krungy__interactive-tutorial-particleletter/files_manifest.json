@@ -1,0 +1,43 @@
+{
+  "source_id": "source_0047",
+  "source_url": "https://github.com/krungy/Interactive_Tutorial_ParticleLetter",
+  "default_branch": "master",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 685
+    },
+    {
+      "repo_path": "css/style.css",
+      "local_path": "files/css/style.css",
+      "bytes": 150
+    },
+    {
+      "repo_path": "js/app.js",
+      "local_path": "files/js/app.js",
+      "bytes": 2044
+    },
+    {
+      "repo_path": "js/particle.js",
+      "local_path": "files/js/particle.js",
+      "bytes": 651
+    },
+    {
+      "repo_path": "js/text.js",
+      "local_path": "files/js/text.js",
+      "bytes": 1648
+    },
+    {
+      "repo_path": "js/visual.js",
+      "local_path": "files/js/visual.js",
+      "bytes": 2009
+    },
+    {
+      "repo_path": ".vscode/settings.json",
+      "local_path": "files/.vscode/settings.json",
+      "bytes": 40
+    }
+  ]
+}

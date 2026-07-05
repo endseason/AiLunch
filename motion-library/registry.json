@@ -1,0 +1,304 @@
+{
+  "version": "0.1.0",
+  "engine": "hyperframes-ready",
+  "styles": [
+    {
+      "id": "product-hunt-clean",
+      "name": "Product Hunt Clean",
+      "description": "Fast, clean launch-demo rhythm for first-time viewers."
+    },
+    {
+      "id": "founder-raw",
+      "name": "Founder Raw",
+      "description": "Keeps screen recording truthful with light emphasis."
+    },
+    {
+      "id": "apple-keynote",
+      "name": "Apple Keynote",
+      "description": "Polished motion, premium pacing, clear reveals."
+    },
+    {
+      "id": "ai-agent-tech",
+      "name": "AI Agent Tech",
+      "description": "Sharper motion language for AI workflow products."
+    }
+  ],
+  "presets": [
+    {
+      "id": "minimal-mask-reveal",
+      "type": "text_motion",
+      "name": "Minimal Mask Reveal",
+      "ui_class": "minimal",
+      "compatible_styles": ["product-hunt-clean", "founder-raw", "apple-keynote"],
+      "recommended_scene_roles": ["setup", "proof", "ending"],
+      "duration": 1.8,
+      "preview": "",
+      "composition": "/motion-library/text-motions/minimal-mask-reveal/composition.html",
+      "variables": {
+        "headline": "一键完成",
+        "themeColor": "#7357FF",
+        "backgroundImage": "frame_01.png"
+      }
+    },
+    {
+      "id": "3d-hero-title",
+      "type": "text_motion",
+      "name": "3D Hero Title",
+      "ui_class": "hero3d",
+      "compatible_styles": ["product-hunt-clean", "apple-keynote", "ai-agent-tech"],
+      "recommended_scene_roles": ["hook", "claim", "cta"],
+      "duration": 2.4,
+      "preview": "/motion-library/text-motions/3d-hero-title/preview.webm",
+      "composition": "/motion-library/text-motions/3d-hero-title/index.html",
+      "variables": {
+        "headline": "Plan your trip in seconds.",
+        "themeColor": "#7357FF",
+        "backgroundImage": "frame_01.png"
+      }
+    },
+    {
+      "id": "energy-frame",
+      "type": "text_motion",
+      "name": "Energy Frame",
+      "ui_class": "energy",
+      "compatible_styles": ["product-hunt-clean", "ai-agent-tech"],
+      "recommended_scene_roles": ["trigger", "reveal"],
+      "duration": 1.6,
+      "preview": "",
+      "composition": "/motion-library/text-motions/energy-frame/composition.html",
+      "variables": {
+        "headline": "点击生成",
+        "themeColor": "#7357FF",
+        "backgroundImage": "frame_01.png"
+      }
+    },
+    {
+      "id": "particle-assemble",
+      "type": "text_motion",
+      "name": "Particle Assemble",
+      "ui_class": "particle",
+      "compatible_styles": ["ai-agent-tech", "apple-keynote"],
+      "recommended_scene_roles": ["reveal", "proof"],
+      "duration": 2.2,
+      "preview": "",
+      "composition": "/motion-library/text-motions/particle-assemble/composition.html",
+      "variables": {
+        "headline": "结果生成",
+        "themeColor": "#7357FF",
+        "backgroundImage": "frame_01.png"
+      }
+    },
+    {
+      "id": "mask-sweep",
+      "type": "text_motion",
+      "name": "Mask Sweep",
+      "ui_class": "sweep",
+      "compatible_styles": ["product-hunt-clean", "apple-keynote"],
+      "recommended_scene_roles": ["proof", "ending"],
+      "duration": 1.6,
+      "preview": "",
+      "composition": "/motion-library/text-motions/mask-sweep/composition.html",
+      "variables": {
+        "headline": "看见完整方案",
+        "themeColor": "#7357FF",
+        "backgroundImage": "frame_01.png"
+      }
+    },
+    {
+      "id": "raw-subtitle",
+      "type": "text_motion",
+      "name": "Raw Subtitle",
+      "ui_class": "raw",
+      "compatible_styles": ["founder-raw", "product-hunt-clean"],
+      "recommended_scene_roles": ["setup", "waiting", "proof"],
+      "duration": 1.2,
+      "preview": "",
+      "composition": "/motion-library/text-motions/raw-subtitle/composition.html",
+      "variables": {
+        "headline": "真实操作过程",
+        "themeColor": "#7357FF",
+        "backgroundImage": "frame_01.png"
+      }
+    },
+    {
+      "id": "ui-camera-push",
+      "type": "shot_motion",
+      "name": "UI Camera Push",
+      "ui_class": "push_in",
+      "compatible_styles": ["product-hunt-clean", "apple-keynote", "ai-agent-tech"],
+      "recommended_scene_roles": ["reveal", "proof"],
+      "duration": 1.8,
+      "preview": "",
+      "composition": "/motion-library/shot-motions/ui-camera-push/composition.html",
+      "variables": {
+        "backgroundImage": "frame_01.png",
+        "zoom": 1.1
+      }
+    },
+    {
+      "id": "slow-ui-pan",
+      "type": "shot_motion",
+      "name": "Slow UI Pan",
+      "ui_class": "slow_pan",
+      "compatible_styles": ["apple-keynote", "founder-raw"],
+      "recommended_scene_roles": ["setup", "proof"],
+      "duration": 2.4,
+      "preview": "",
+      "composition": "/motion-library/shot-motions/slow-ui-pan/composition.html",
+      "variables": {
+        "backgroundImage": "frame_01.png",
+        "pan": "horizontal"
+      }
+    },
+    {
+      "id": "cursor-follow",
+      "type": "shot_motion",
+      "name": "Cursor Follow",
+      "ui_class": "cursor_follow",
+      "compatible_styles": ["founder-raw", "ai-agent-tech"],
+      "recommended_scene_roles": ["setup", "trigger"],
+      "duration": 1.8,
+      "preview": "",
+      "composition": "/motion-library/shot-motions/cursor-follow/composition.html",
+      "variables": {
+        "backgroundImage": "frame_01.png",
+        "cursorPath": []
+      }
+    },
+    {
+      "id": "button-focus",
+      "type": "shot_motion",
+      "name": "Button Focus",
+      "ui_class": "quick_zoom",
+      "compatible_styles": ["product-hunt-clean", "ai-agent-tech"],
+      "recommended_scene_roles": ["trigger"],
+      "duration": 1.2,
+      "preview": "",
+      "composition": "/motion-library/shot-motions/button-focus/composition.html",
+      "variables": {
+        "backgroundImage": "frame_01.png",
+        "target": "primary_button"
+      }
+    },
+    {
+      "id": "raw-screen-recording",
+      "type": "shot_motion",
+      "name": "Raw Screen Recording",
+      "ui_class": "hold_frame",
+      "compatible_styles": ["founder-raw", "product-hunt-clean"],
+      "recommended_scene_roles": ["waiting", "proof"],
+      "duration": 1.5,
+      "preview": "",
+      "composition": "/motion-library/shot-motions/raw-screen-recording/composition.html",
+      "variables": {
+        "backgroundImage": "frame_01.png"
+      }
+    },
+    {
+      "id": "result-highlight",
+      "type": "shot_motion",
+      "name": "Result Highlight",
+      "ui_class": "focus_area",
+      "compatible_styles": ["product-hunt-clean", "apple-keynote", "ai-agent-tech"],
+      "recommended_scene_roles": ["reveal", "proof"],
+      "duration": 1.6,
+      "preview": "",
+      "composition": "/motion-library/shot-motions/result-highlight/composition.html",
+      "variables": {
+        "backgroundImage": "frame_01.png",
+        "target": "result_area"
+      }
+    },
+    {
+      "id": "clean-cut",
+      "type": "transition",
+      "name": "Clean Cut",
+      "ui_class": "cut",
+      "compatible_styles": ["product-hunt-clean", "founder-raw"],
+      "recommended_for": ["setup_to_trigger", "proof_to_ending"],
+      "duration": 0.2,
+      "preview": "",
+      "composition": "/motion-library/transitions/clean-cut/composition.html",
+      "variables": {
+        "fromFrame": "shot_01.png",
+        "toFrame": "shot_02.png"
+      }
+    },
+    {
+      "id": "flash-cut",
+      "type": "transition",
+      "name": "Flash Cut",
+      "ui_class": "flash",
+      "compatible_styles": ["product-hunt-clean", "ai-agent-tech"],
+      "recommended_for": ["trigger_to_reveal"],
+      "duration": 0.4,
+      "preview": "",
+      "composition": "/motion-library/transitions/flash-cut/composition.html",
+      "variables": {
+        "fromFrame": "shot_01.png",
+        "toFrame": "shot_02.png"
+      }
+    },
+    {
+      "id": "slide-push",
+      "type": "transition",
+      "name": "Slide Push",
+      "ui_class": "slide",
+      "compatible_styles": ["product-hunt-clean", "apple-keynote"],
+      "recommended_for": ["setup_to_trigger", "proof_to_ending"],
+      "duration": 0.6,
+      "preview": "",
+      "composition": "/motion-library/transitions/slide-push/composition.html",
+      "variables": {
+        "fromFrame": "shot_01.png",
+        "toFrame": "shot_02.png"
+      }
+    },
+    {
+      "id": "zoom-through-button",
+      "type": "transition",
+      "name": "Zoom Through Button",
+      "ui_class": "zoom_blur",
+      "compatible_styles": ["product-hunt-clean", "ai-agent-tech"],
+      "recommended_for": ["trigger_to_reveal"],
+      "duration": 0.6,
+      "preview": "",
+      "composition": "/motion-library/transitions/zoom-through-button/composition.html",
+      "variables": {
+        "fromFrame": "shot_02.png",
+        "toFrame": "shot_03.png",
+        "connectionObject": "generate_button"
+      }
+    },
+    {
+      "id": "match-wipe",
+      "type": "transition",
+      "name": "Match Wipe",
+      "ui_class": "wipe",
+      "compatible_styles": ["apple-keynote", "ai-agent-tech"],
+      "recommended_for": ["comparison", "before_after"],
+      "duration": 0.7,
+      "preview": "",
+      "composition": "/motion-library/transitions/match-wipe/composition.html",
+      "variables": {
+        "fromFrame": "shot_01.png",
+        "toFrame": "shot_02.png"
+      }
+    },
+    {
+      "id": "soft-fade",
+      "type": "transition",
+      "name": "Soft Fade",
+      "ui_class": "fade",
+      "compatible_styles": ["apple-keynote", "founder-raw"],
+      "recommended_for": ["ending", "proof_to_ending"],
+      "duration": 0.8,
+      "preview": "",
+      "composition": "/motion-library/transitions/soft-fade/composition.html",
+      "variables": {
+        "fromFrame": "shot_01.png",
+        "toFrame": "shot_02.png"
+      }
+    }
+  ]
+}

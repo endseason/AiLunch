@@ -1,0 +1,48 @@
+{
+  "source_id": "source_0051",
+  "source_url": "https://github.com/aws-samples/amazon-sumerian-hosts",
+  "default_branch": "mainline2.0",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 5261
+    },
+    {
+      "repo_path": "docs_template/readme.md",
+      "local_path": "files/docs_template/readme.md",
+      "bytes": 328
+    },
+    {
+      "repo_path": "packages/amazon-sumerian-hosts-babylon/README.md",
+      "local_path": "files/packages/amazon-sumerian-hosts-babylon/README.md",
+      "bytes": 10042
+    },
+    {
+      "repo_path": "packages/amazon-sumerian-hosts-babylon/test/integration_test/README.md",
+      "local_path": "files/packages/amazon-sumerian-hosts-babylon/test/integration_test/README.md",
+      "bytes": 1221
+    },
+    {
+      "repo_path": "packages/amazon-sumerian-hosts-core/README.md",
+      "local_path": "files/packages/amazon-sumerian-hosts-core/README.md",
+      "bytes": 1306
+    },
+    {
+      "repo_path": "packages/amazon-sumerian-hosts-core/test/integration_test/README.md",
+      "local_path": "files/packages/amazon-sumerian-hosts-core/test/integration_test/README.md",
+      "bytes": 1069
+    },
+    {
+      "repo_path": "packages/amazon-sumerian-hosts-three/README.md",
+      "local_path": "files/packages/amazon-sumerian-hosts-three/README.md",
+      "bytes": 55163
+    },
+    {
+      "repo_path": "packages/amazon-sumerian-hosts-three/test/integration_test/README.md",
+      "local_path": "files/packages/amazon-sumerian-hosts-three/test/integration_test/README.md",
+      "bytes": 1000
+    }
+  ]
+}

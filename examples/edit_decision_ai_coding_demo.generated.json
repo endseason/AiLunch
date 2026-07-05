@@ -1,0 +1,86 @@
+{
+  "timeline": [
+    {
+      "segment_id": "seg_001",
+      "source_event": "evt_001",
+      "narrative_role": "hook",
+      "duration": 1.3,
+      "emphasis": "hold",
+      "subtitle": "",
+      "rationale": "Supports the narrative but can be removed during human review."
+    },
+    {
+      "segment_id": "seg_002",
+      "source_event": "evt_002",
+      "narrative_role": "setup",
+      "duration": 2.2,
+      "emphasis": "none",
+      "subtitle": "",
+      "rationale": "Establishes the starting point before the proof."
+    },
+    {
+      "segment_id": "seg_003",
+      "source_event": "evt_003",
+      "narrative_role": "waiting",
+      "duration": 1.2,
+      "emphasis": "fast_forward",
+      "subtitle": "正在生成",
+      "rationale": "Compresses the wait so the reveal feels fast."
+    },
+    {
+      "segment_id": "seg_004",
+      "source_event": "evt_004",
+      "narrative_role": "reveal",
+      "duration": 3.5,
+      "emphasis": "pause_zoom",
+      "subtitle": "从一句需求到可运行产品",
+      "rationale": "Proves the core claim: 从一句需求到可运行产品."
+    },
+    {
+      "segment_id": "seg_005",
+      "source_event": "evt_005",
+      "narrative_role": "proof",
+      "duration": 2.5,
+      "emphasis": "none",
+      "subtitle": "",
+      "rationale": "Supports the narrative but can be removed during human review."
+    },
+    {
+      "segment_id": "seg_006",
+      "source_event": "evt_006",
+      "narrative_role": "waiting",
+      "duration": 1.2,
+      "emphasis": "fast_forward",
+      "subtitle": "正在生成",
+      "rationale": "Compresses the wait so the reveal feels fast."
+    },
+    {
+      "segment_id": "seg_007",
+      "source_event": "evt_007",
+      "narrative_role": "reveal",
+      "duration": 3.5,
+      "emphasis": "pause_zoom",
+      "subtitle": "从一句需求到可运行产品",
+      "rationale": "Proves the core claim: 从一句需求到可运行产品."
+    },
+    {
+      "segment_id": "seg_008",
+      "source_event": "evt_008",
+      "narrative_role": "trigger",
+      "duration": 3.0,
+      "emphasis": "pause",
+      "subtitle": "",
+      "rationale": "Proves the core claim: 从一句需求到可运行产品."
+    },
+    {
+      "segment_id": "seg_009",
+      "source_event": "evt_009",
+      "narrative_role": "ending",
+      "duration": 3.0,
+      "emphasis": "hold",
+      "subtitle": "完成",
+      "rationale": "Proves the core claim: 从一句需求到可运行产品."
+    }
+  ],
+  "estimated_total_duration_sec": 21.4
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "source_0042",
+  "source_url": "https://github.com/therealtakeshi/textpression",
+  "default_branch": "master",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 770
+    },
+    {
+      "repo_path": "src/assets/fonts/lemon_milk/README.txt",
+      "local_path": "files/src/assets/fonts/lemon_milk/README.txt",
+      "bytes": 1251
+    },
+    {
+      "repo_path": "LICENSE",
+      "local_path": "files/LICENSE",
+      "bytes": 1074
+    },
+    {
+      "repo_path": "src/assets/css/animate/LICENSE",
+      "local_path": "files/src/assets/css/animate/LICENSE",
+      "bytes": 1077
+    },
+    {
+      "repo_path": "src/assets/fonts/Roboto_Mono/LICENSE.txt",
+      "local_path": "files/src/assets/fonts/Roboto_Mono/LICENSE.txt",
+      "bytes": 11560
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 3817
+    },
+    {
+      "repo_path": "src/index.html",
+      "local_path": "files/src/index.html",
+      "bytes": 7372
+    }
+  ]
+}

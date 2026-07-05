@@ -1,0 +1,20 @@
+{
+  "id": "cyberpunk_glitch_assemble_001",
+  "name": "Cyberpunk Glitch Assemble",
+  "category": "text",
+  "subcategory": "glitch-assemble",
+  "source_ids": [
+    "source_0042",
+    "source_0049"
+  ],
+  "duration": 1.9,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/cyberpunk_glitch_assemble_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/cyberpunk_glitch_assemble_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

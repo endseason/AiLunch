@@ -1,0 +1,33 @@
+{
+  "source_id": "source_0035",
+  "source_url": "https://github.com/Thakuma07/JobyAviation-MenuAnimation",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 2183
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 997
+    },
+    {
+      "repo_path": "script.js",
+      "local_path": "files/script.js",
+      "bytes": 6560
+    },
+    {
+      "repo_path": "styles.css",
+      "local_path": "files/styles.css",
+      "bytes": 3216
+    },
+    {
+      "repo_path": "package.json",
+      "local_path": "files/package.json",
+      "bytes": 425
+    }
+  ]
+}

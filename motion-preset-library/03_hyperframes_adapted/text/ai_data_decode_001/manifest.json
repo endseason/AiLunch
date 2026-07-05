@@ -1,0 +1,20 @@
+{
+  "id": "ai_data_decode_001",
+  "name": "AI Data Decode",
+  "category": "text",
+  "subcategory": "character-decode",
+  "source_ids": [
+    "source_0047",
+    "source_0048"
+  ],
+  "duration": 2.6,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/ai_data_decode_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/ai_data_decode_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

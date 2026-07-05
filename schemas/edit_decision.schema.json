@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EditDecision",
+  "type": "object",
+  "required": ["timeline", "estimated_total_duration_sec"],
+  "additionalProperties": false,
+  "properties": {
+    "timeline": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/segment"
+      }
+    },
+    "estimated_total_duration_sec": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "$defs": {
+    "segment": {
+      "type": "object",
+      "required": [
+        "segment_id",
+        "source_event",
+        "narrative_role",
+        "trim",
+        "duration",
+        "emphasis",
+        "subtitle",
+        "rationale"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "segment_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_event": {
+          "type": "string",
+          "minLength": 1
+        },
+        "narrative_role": {
+          "type": "string",
+          "enum": [
+            "hook",
+            "setup",
+            "trigger",
+            "waiting",
+            "reveal",
+            "proof",
+            "comparison",
+            "ending"
+          ]
+        },
+        "trim": {
+          "type": "object",
+          "required": ["start", "end"],
+          "additionalProperties": false,
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "end": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "duration": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "emphasis": {
+          "type": "string",
+          "enum": [
+            "none",
+            "hold",
+            "pause",
+            "fast_forward",
+            "jump_cut",
+            "zoom",
+            "pause_zoom",
+            "split_comparison",
+            "transition"
+          ]
+        },
+        "subtitle": {
+          "type": "string",
+          "maxLength": 24
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

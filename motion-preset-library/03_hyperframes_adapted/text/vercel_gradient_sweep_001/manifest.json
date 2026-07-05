@@ -1,0 +1,20 @@
+{
+  "id": "vercel_gradient_sweep_001",
+  "name": "Vercel Gradient Sweep",
+  "category": "text",
+  "subcategory": "liquid-gradient",
+  "source_ids": [
+    "source_0034",
+    "source_0031"
+  ],
+  "duration": 2.8,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/vercel_gradient_sweep_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/vercel_gradient_sweep_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

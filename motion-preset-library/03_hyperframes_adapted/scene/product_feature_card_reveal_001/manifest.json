@@ -1,0 +1,20 @@
+{
+  "id": "product_feature_card_reveal_001",
+  "name": "Product Feature Card Reveal",
+  "category": "scene",
+  "subcategory": "feature-reveal",
+  "source_ids": [
+    "source_0014",
+    "source_0011"
+  ],
+  "duration": 3.0,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/product_feature_card_reveal_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/product_feature_card_reveal_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

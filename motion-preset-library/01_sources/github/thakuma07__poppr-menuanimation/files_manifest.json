@@ -1,0 +1,33 @@
+{
+  "source_id": "source_0015",
+  "source_url": "https://github.com/Thakuma07/Poppr-MenuAnimation",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 1467
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 1826
+    },
+    {
+      "repo_path": "script.js",
+      "local_path": "files/script.js",
+      "bytes": 4136
+    },
+    {
+      "repo_path": "styles.css",
+      "local_path": "files/styles.css",
+      "bytes": 2921
+    },
+    {
+      "repo_path": "package.json",
+      "local_path": "files/package.json",
+      "bytes": 655
+    }
+  ]
+}

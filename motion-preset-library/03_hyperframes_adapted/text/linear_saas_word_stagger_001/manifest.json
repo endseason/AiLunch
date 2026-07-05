@@ -1,0 +1,20 @@
+{
+  "id": "linear_saas_word_stagger_001",
+  "name": "Linear SaaS Word Stagger",
+  "category": "text",
+  "subcategory": "word-stagger",
+  "source_ids": [
+    "source_0013",
+    "source_0018"
+  ],
+  "duration": 2.4,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/linear_saas_word_stagger_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/linear_saas_word_stagger_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

@@ -1,0 +1,43 @@
+{
+  "source_id": "source_0024",
+  "source_url": "https://github.com/ObaidNadeem/Stagger-Text-Reveal-Animation-CSS",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 6666
+    },
+    {
+      "repo_path": "LICENSE",
+      "local_path": "files/LICENSE",
+      "bytes": 1063
+    },
+    {
+      "repo_path": "examples/src/index.html",
+      "local_path": "files/examples/src/index.html",
+      "bytes": 592
+    },
+    {
+      "repo_path": "examples/src/index.js",
+      "local_path": "files/examples/src/index.js",
+      "bytes": 7016
+    },
+    {
+      "repo_path": "examples/src/style.css",
+      "local_path": "files/examples/src/style.css",
+      "bytes": 1574
+    },
+    {
+      "repo_path": "src/StaggerTextChange.js",
+      "local_path": "files/src/StaggerTextChange.js",
+      "bytes": 8601
+    },
+    {
+      "repo_path": "src/StaggerTextReveal.js",
+      "local_path": "files/src/StaggerTextReveal.js",
+      "bytes": 3859
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "audience_reaction": "原来从需求到产品可以这么快",
+  "core_claim": "从一句需求到可运行产品",
+  "proof_strategy": "waiting_reveal",
+  "tone": "technical",
+  "ignore_points": [],
+  "highlight_events": [
+    "evt_004",
+    "evt_007",
+    "evt_008",
+    "evt_009"
+  ]
+}

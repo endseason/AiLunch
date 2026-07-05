@@ -1,0 +1,28 @@
+{
+  "source_id": "source_0006",
+  "source_url": "https://github.com/haseebjaved4212/Real-Estate-Agency-Website",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 5637
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 7803
+    },
+    {
+      "repo_path": "script.js",
+      "local_path": "files/script.js",
+      "bytes": 18982
+    },
+    {
+      "repo_path": "style.css",
+      "local_path": "files/style.css",
+      "bytes": 12097
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DirectorBrief",
+  "type": "object",
+  "required": [
+    "audience_reaction",
+    "core_claim",
+    "proof_strategy",
+    "tone",
+    "ignore_points",
+    "highlight_events"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "audience_reaction": {
+      "type": "string",
+      "minLength": 1
+    },
+    "core_claim": {
+      "type": "string",
+      "minLength": 1
+    },
+    "proof_strategy": {
+      "type": "string",
+      "enum": [
+        "waiting_reveal",
+        "before_after",
+        "step_reduction",
+        "comparison",
+        "transformation",
+        "live_demo",
+        "timeline_compression"
+      ]
+    },
+    "tone": {
+      "type": "string",
+      "enum": [
+        "fast",
+        "minimal",
+        "premium",
+        "playful",
+        "technical",
+        "calm"
+      ]
+    },
+    "ignore_points": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "highlight_events": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

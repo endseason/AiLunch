@@ -1,0 +1,43 @@
+{
+  "source_id": "source_0012",
+  "source_url": "https://github.com/adrianhajdin/gsap_cocktails",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 6520
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 368
+    },
+    {
+      "repo_path": "constants/index.js",
+      "local_path": "files/constants/index.js",
+      "bytes": 3299
+    },
+    {
+      "repo_path": "eslint.config.js",
+      "local_path": "files/eslint.config.js",
+      "bytes": 844
+    },
+    {
+      "repo_path": "src/App.jsx",
+      "local_path": "files/src/App.jsx",
+      "bytes": 594
+    },
+    {
+      "repo_path": "src/components/About.jsx",
+      "local_path": "files/src/components/About.jsx",
+      "bytes": 2082
+    },
+    {
+      "repo_path": "src/components/Art.jsx",
+      "local_path": "files/src/components/Art.jsx",
+      "bytes": 1918
+    }
+  ]
+}

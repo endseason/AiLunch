@@ -1,0 +1,20 @@
+{
+  "id": "runway_cinematic_type_001",
+  "name": "Runway Cinematic Type",
+  "category": "scene",
+  "subcategory": "hero-title",
+  "source_ids": [
+    "source_0003",
+    "source_0048"
+  ],
+  "duration": 3.2,
+  "aspect_ratios_supported": [
+    "16:9"
+  ],
+  "composition": "index.html",
+  "params_example": "params.example.json",
+  "preview_mp4": "../../../../04_previews/mp4/runway_cinematic_type_001.mp4",
+  "thumbnail": "../../../../04_previews/thumbnails/runway_cinematic_type_001.png",
+  "status": "adapted",
+  "license_note": "Original HyperFrames rewrite inspired by collected sources; source licenses still require review before commercial reuse of any borrowed assets."
+}

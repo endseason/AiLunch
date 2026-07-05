@@ -1,0 +1,43 @@
+{
+  "source_id": "source_0041",
+  "source_url": "https://github.com/mooyeon-choi/kinetic-typography-3",
+  "default_branch": "main",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "README.md",
+      "local_path": "files/README.md",
+      "bytes": 553
+    },
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 494
+    },
+    {
+      "repo_path": "app.js",
+      "local_path": "files/app.js",
+      "bytes": 1213
+    },
+    {
+      "repo_path": "particle.js",
+      "local_path": "files/particle.js",
+      "bytes": 1772
+    },
+    {
+      "repo_path": "style.css",
+      "local_path": "files/style.css",
+      "bytes": 221
+    },
+    {
+      "repo_path": "text.js",
+      "local_path": "files/text.js",
+      "bytes": 2076
+    },
+    {
+      "repo_path": "visual.js",
+      "local_path": "files/visual.js",
+      "bytes": 1825
+    }
+  ]
+}

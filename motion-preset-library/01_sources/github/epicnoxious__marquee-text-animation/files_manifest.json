@@ -1,0 +1,38 @@
+{
+  "source_id": "source_0009",
+  "source_url": "https://github.com/EpicNoxious/marquee-text-animation",
+  "default_branch": "master",
+  "updated_at": "2026-07-04",
+  "files": [
+    {
+      "repo_path": "index.html",
+      "local_path": "files/index.html",
+      "bytes": 2607
+    },
+    {
+      "repo_path": "app.js",
+      "local_path": "files/app.js",
+      "bytes": 552
+    },
+    {
+      "repo_path": "styles.css",
+      "local_path": "files/styles.css",
+      "bytes": 1257
+    },
+    {
+      "repo_path": "arrow1.svg",
+      "local_path": "files/arrow1.svg",
+      "bytes": 497
+    },
+    {
+      "repo_path": "arrow2.svg",
+      "local_path": "files/arrow2.svg",
+      "bytes": 1063
+    },
+    {
+      "repo_path": "arrow3.svg",
+      "local_path": "files/arrow3.svg",
+      "bytes": 734
+    }
+  ]
+}
