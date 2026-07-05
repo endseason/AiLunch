@@ -9,3 +9,16 @@ tmp/
 *.egg-info/
 .env
 *.local
+node_modules/
+*.docx
+*.doc
+*.pdf
+*.mov
+*.mp4
+*.png
+*.jpg
+*.jpeg
+tmp/
+analysis/
+replica/
+examples/
